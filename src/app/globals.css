@@ -178,20 +178,17 @@
 
   .falling-item {
     @apply absolute top-[-10%] z-0;
-    animation: fall 10s linear infinite;
+    animation-name: fall;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
   }
 
   .ticket {
-    @apply w-12 h-6 bg-accent border-2 border-accent-foreground rounded-md flex items-center justify-center;
-    content: 'TICKET';
-    font-size: 8px;
-    font-weight: bold;
-    color: hsl(var(--accent-foreground));
+    @apply w-12 h-6 bg-accent border-2 border-accent-foreground rounded-md;
   }
 
   .money {
-    @apply w-16 h-8 bg-primary rounded-sm flex items-center justify-center text-primary-foreground font-extrabold text-lg;
-    content: '$';
+    @apply w-16 h-8 bg-primary rounded-sm;
   }
 
   @keyframes fall {
@@ -199,8 +196,17 @@
       transform: translateY(0) rotate(0deg);
       opacity: 1;
     }
+    25% {
+      transform: translateY(25vh) rotate(var(--sway-1-rot)) translateX(var(--sway-1-x));
+    }
+    50% {
+      transform: translateY(50vh) rotate(var(--sway-2-rot)) translateX(var(--sway-2-x));
+    }
+    75% {
+      transform: translateY(75vh) rotate(var(--sway-3-rot)) translateX(var(--sway-3-x));
+    }
     100% {
-      transform: translateY(100vh) rotate(720deg);
+      transform: translateY(110vh) rotate(var(--final-rot)) translateX(var(--final-x));
       opacity: 0;
     }
   }
