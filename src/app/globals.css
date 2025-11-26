@@ -184,11 +184,51 @@
   }
 
   .ticket {
-    @apply w-12 h-6 bg-accent border-2 border-accent-foreground rounded-md;
+    @apply relative w-16 h-8;
+    background-color: hsl(var(--accent));
+    border-radius: 5px;
+  }
+
+  .ticket::before,
+  .ticket::after {
+    content: '';
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background-color: hsl(var(--background) / 0.5);
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .ticket::before {
+    left: -5px;
+  }
+
+  .ticket::after {
+    right: -5px;
   }
 
   .money {
-    @apply w-16 h-8 bg-primary rounded-sm;
+    @apply relative flex items-center justify-center w-20 h-10;
+    background-color: hsl(var(--primary));
+    border: 2px solid hsl(var(--primary-foreground) / 0.5);
+    border-radius: 4px;
+    color: hsl(var(--primary-foreground));
+  }
+
+  .money::before {
+    content: '$';
+    font-size: 1.25rem;
+    font-weight: bold;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    border: 2px solid hsl(var(--primary-foreground) / 0.5);
+    border-radius: 50%;
   }
 
   @keyframes fall {
