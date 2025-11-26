@@ -23,10 +23,10 @@ export function PrizeGallery({ images }: { images: ImagePlaceholder[] }) {
       aria-label="Galeria de imagens do prêmio"
     >
       <CarouselContent>
-        {images.map(image => (
+        {images.map((image, index) => (
           <CarouselItem key={image.id}>
             <div className="p-1">
-              <Card className="overflow-hidden shadow-lg">
+              <Card className="overflow-hidden shadow-lg border-border/50">
                 <CardContent className="flex aspect-[6/5] items-center justify-center p-0">
                   <Image
                     src={image.imageUrl}
@@ -35,7 +35,7 @@ export function PrizeGallery({ images }: { images: ImagePlaceholder[] }) {
                     height={500}
                     data-ai-hint={image.imageHint}
                     className="object-cover w-full h-full"
-                    priority={images.indexOf(image) === 0}
+                    priority={index === 0}
                   />
                 </CardContent>
               </Card>

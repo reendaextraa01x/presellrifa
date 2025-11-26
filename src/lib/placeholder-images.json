@@ -3,37 +3,37 @@
     {
       "id": "prize-ps5-console",
       "description": "A front view of the PlayStation 5 console standing vertically.",
-      "imageUrl": "https://images.unsplash.com/photo-1657536488985-60f1be648e77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwcml6ZSUyMGNvbnNvbGV8ZW58MHx8fHwxNzY0MTcxNzcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "prize console"
     },
     {
       "id": "prize-ps5-dualsense",
       "description": "A close-up of the PlayStation 5 DualSense controller.",
-      "imageUrl": "https://images.unsplash.com/photo-1731834452965-8f57bf65cc65?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcml6ZSUyMGNvbnRyb2xsZXJ8ZW58MHx8fHwxNzY0MTcxNzcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1605901309584-818e52360d31?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "prize controller"
     },
     {
       "id": "prize-gow",
       "description": "Game cover art for God of War Ragnarok.",
-      "imageUrl": "https://images.unsplash.com/photo-1659652272218-c6cd2ae219a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwcml6ZSUyMGdhbWV8ZW58MHx8fHwxNzY0MTcxNzcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1695026228495-a044b7f58a75?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "prize game"
     },
     {
       "id": "winner-1",
       "description": "A smiling man in his 30s holding a generic prize box.",
-      "imageUrl": "https://images.unsplash.com/photo-1664399920416-b6b85d2336dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3aW5uZXIlMjBwZXJzb258ZW58MHx8fHwxNzY0MTcxNzcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1534030347209-467a5b0aa3e6?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "winner person"
     },
     {
       "id": "winner-2",
       "description": "A happy woman in her 20s celebrating.",
-      "imageUrl": "https://images.unsplash.com/photo-1551727981-bfe3e86eaa00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3aW5uZXIlMjBwZXJzb258ZW58MHx8fHwxNzY0MTcxNzcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "winner person"
     },
     {
       "id": "winner-3",
       "description": "A young person excitedly unboxing a gift.",
-      "imageUrl": "https://images.unsplash.com/photo-1551862780-b5ef3bdcc5f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2lubmVyJTIwcGVyc29ufGVufDB8fHx8MTc2NDE3MTc3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1590650213165-c6de0c9a4a75?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "imageHint": "winner person"
     }
   ]

@@ -26,13 +26,12 @@ const generatePersuasiveContentPrompt = ai.definePrompt({
   Channel Name: {{channelName}}
   End Date: {{endDate}}
 
-  Your goal is to maximize participation by crafting persuasive descriptions, urgency triggers, and trust seals.
+  Your goal is to maximize participation by crafting a persuasive description, an urgency trigger, and a trust seal.
   The end date is formatted as YYYY-MM-DD.
 
-  Output a JSON object with the following keys:
-  - prizeDescription: A persuasive and engaging description of the raffle prize.
-  - urgencyTrigger: A short, compelling statement to create a sense of urgency (e.g., "Limited time offer!").
-  - trustSeal: A statement to build trust and credibility (e.g., "Official raffle by {{channelName}}").`,
+  - prizeDescription: Make it exciting. Focus on the benefits and the experience of winning, not just the product features. Use strong, evocative language.
+  - urgencyTrigger: Create a powerful sense of FOMO (Fear Of Missing Out). Mention that tickets are selling out fast or that this is a unique, one-time opportunity.
+  - trustSeal: Reassure participants. Emphasize that the raffle is official and backed by a trusted name.`,
 });
 
 const generatePersuasiveContentFlow = ai.defineFlow(
