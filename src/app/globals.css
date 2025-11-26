@@ -141,4 +141,26 @@
       background-position: 60px 0;
     }
   }
+
+  .btn-exclusive {
+    @apply bg-gradient-to-r from-primary via-accent to-primary;
+    background-size: 200% auto;
+    animation: text-gradient 3s linear infinite;
+    --shadow-primary: hsl(var(--primary) / 0.5);
+    --shadow-accent: hsl(var(--accent) / 0.5);
+    box-shadow: 0 0 20px 5px var(--shadow-primary);
+    animation: text-gradient 3s linear infinite, glowing-shadow 4s ease-in-out infinite alternate;
+  }
+
+  @keyframes glowing-shadow {
+    0% {
+      box-shadow: 0 0 20px 5px var(--shadow-primary);
+    }
+    50% {
+      box-shadow: 0 0 30px 10px var(--shadow-accent);
+    }
+    100% {
+      box-shadow: 0 0 20px 5px var(--shadow-primary);
+    }
+  }
 }
