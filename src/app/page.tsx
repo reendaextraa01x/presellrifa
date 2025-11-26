@@ -85,7 +85,7 @@ export default function RafflePage() {
               <h2 className="mt-4 text-2xl font-bold text-accent">
                 R$1.000 no PIX
               </h2>
-              <p className="text-foreground">Sorteio instantâneo, dinheiro na sua conta!</p>
+              <p className="text-lg text-foreground">Sorteio instantâneo, dinheiro na sua conta!</p>
             </CardContent>
           </Card>
         </div>
@@ -126,13 +126,19 @@ export default function RafflePage() {
               {ticketsSoldPercentage}% dos bilhetes já foram comprados!
             </p>
           </div>
-
-          <Button
-            size="lg"
-            className="mt-8 px-12 py-8 text-xl font-bold uppercase text-accent-foreground transition-transform duration-300 hover:scale-110 btn-exclusive w-full max-w-sm"
-          >
-            Participar da Rifa
-          </Button>
+            <a 
+              href="https://visaodejogo.clickrifas.com/r1000-no-pix-/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full max-w-sm"
+            >
+              <Button
+                size="lg"
+                className="mt-8 px-12 py-8 text-xl font-bold uppercase text-accent-foreground transition-transform duration-300 hover:scale-110 btn-exclusive w-full"
+              >
+                Participar da Rifa
+              </Button>
+            </a>
 
           <div className="mt-8 relative w-full max-w-sm overflow-x-hidden rounded-full bg-black/50 border border-primary/20 p-2 shadow-lg shadow-primary/10">
             <div className="relative flex h-8 items-center overflow-x-hidden">
