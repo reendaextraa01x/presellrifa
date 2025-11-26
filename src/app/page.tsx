@@ -66,7 +66,10 @@ export default function RafflePage() {
               RIFA RELÂMPAGO ⚡️
             </span>
           </h1>
-          <p className="mt-4 text-lg text-foreground">
+          <p
+            className="mt-4 text-xl font-bold text-white/90"
+            style={{ textShadow: '0 2px 4px rgba(0,0,0,0.5)' }}
+          >
             Concorra a R$1.000 no PIX e mude de vida!
           </p>
           <Card className="mt-6 w-full max-w-md bg-card/70 backdrop-blur-sm border-primary/30 shadow-lg shadow-primary/10">
@@ -105,7 +108,7 @@ export default function RafflePage() {
                 <span className="text-xs text-muted-foreground block">HORAS</span>
               </div>
               <div className="bg-background/50 p-2 rounded-lg">
-                <span className="text-3xl font-bold text-white">{String(timeLeft.minutes).padStart(2, '0')}</span>
+                <span className="text-3xl font-bold text-white">{String(timeLeft.minutes).padStart(2, '0-')}</span>
                 <span className="text-xs text-muted-foreground block">MIN</span>
               </div>
               <div className="bg-background/50 p-2 rounded-lg">
