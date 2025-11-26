@@ -62,9 +62,8 @@ export default function RafflePage() {
         {/* Prize Section */}
         <div className="flex flex-col items-center text-center">
           <h1 className="text-4xl sm:text-5xl font-extrabold text-white md:text-6xl">
-            PARTICIPE DA{' '}
             <span className="text-gradient-animated animate-pulse">
-              RIFA RELÂMPAGO
+              RIFA RELÂMPAGO ⚡️
             </span>
           </h1>
           <p className="mt-4 text-lg text-foreground/80">
