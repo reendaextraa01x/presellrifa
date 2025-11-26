@@ -175,4 +175,33 @@
   .animate-marquee {
     animation: marquee 20s linear infinite;
   }
+
+  .falling-item {
+    @apply absolute top-[-10%] z-0;
+    animation: fall 10s linear infinite;
+  }
+
+  .ticket {
+    @apply w-12 h-6 bg-accent border-2 border-accent-foreground rounded-md flex items-center justify-center;
+    content: 'TICKET';
+    font-size: 8px;
+    font-weight: bold;
+    color: hsl(var(--accent-foreground));
+  }
+
+  .money {
+    @apply w-16 h-8 bg-primary rounded-sm flex items-center justify-center text-primary-foreground font-extrabold text-lg;
+    content: '$';
+  }
+
+  @keyframes fall {
+    0% {
+      transform: translateY(0) rotate(0deg);
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(100vh) rotate(720deg);
+      opacity: 0;
+    }
+  }
 }
