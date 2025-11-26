@@ -44,8 +44,8 @@ export default function RafflePage() {
               {persuasivePhrases.map((phrase, index) => (
                 <span
                   key={index}
-                  className="text-white text-lg font-semibold mx-6"
-                  style={{ textShadow: '0 2px 4px rgba(0,0,0,0.5)' }}
+                  className="text-accent text-xl font-bold mx-8"
+                  style={{ textShadow: '0 0 5px hsl(var(--accent) / 0.5)' }}
                 >
                   {phrase}
                 </span>
@@ -53,8 +53,8 @@ export default function RafflePage() {
               {persuasivePhrases.map((phrase, index) => (
                 <span
                   key={`duplicate-${index}`}
-                  className="text-white text-lg font-semibold mx-6"
-                  style={{ textShadow: '0 2px 4px rgba(0,0,0,0.5)' }}
+                  className="text-accent text-xl font-bold mx-8"
+                  style={{ textShadow: '0 0 5px hsl(var(--accent) / 0.5)' }}
                 >
                   {phrase}
                 </span>
