@@ -72,7 +72,7 @@ export default function RafflePage() {
           <Card className="mt-6 w-full max-w-md bg-card/70 backdrop-blur-sm border-primary/30 shadow-lg shadow-primary/10">
             <CardContent className="p-4">
               <Image
-                src="https://picsum.photos/seed/pix-money/600/400"
+                src="https://i.imgur.com/UEGJG2a.png"
                 alt="Prêmio da Rifa - R$1.000 no PIX"
                 width={600}
                 height={400}
