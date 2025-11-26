@@ -55,7 +55,8 @@ export default function RafflePage() {
     fetchContent();
 
     // Set month on client to avoid hydration mismatch
-    setCurrentMonth(new Date().toLocaleString('default', { month: 'long' }));
+    const date = new Date();
+    setCurrentMonth(date.toLocaleString('pt-BR', { month: 'long' }));
   }, []);
 
   const prizeImages = PlaceHolderImages.filter(img =>
