@@ -70,7 +70,7 @@ export default function RafflePage() {
             className="mt-4 text-xl font-bold text-white"
             style={{ textShadow: '0 2px 4px rgba(0,0,0,0.5)' }}
           >
-            Concorra a R$1.000 no PIX e mude de vida!
+            Concorra a R$1.000 no PIX e passe o final de ano com dinheiro na conta!
           </p>
           <Card className="mt-6 w-full max-w-md bg-card/70 backdrop-blur-sm border-primary/30 shadow-lg shadow-primary/10">
             <CardContent className="p-4">
