@@ -26,7 +26,7 @@ export default function RafflePage() {
 
         <Button
           size="lg"
-          className="mt-12 bg-accent px-16 py-8 text-xl font-bold text-accent-foreground shadow-lg shadow-accent/20 transition-transform duration-300 hover:scale-105 hover:bg-accent/90"
+          className="mt-12 bg-accent px-16 py-8 text-xl font-bold uppercase text-accent-foreground shadow-lg shadow-accent/20 transition-transform duration-300 hover:scale-110 hover:bg-accent/90 animate-pulse"
         >
           Participar da Rifa
         </Button>
