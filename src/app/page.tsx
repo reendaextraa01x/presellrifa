@@ -38,21 +38,23 @@ export default function RafflePage() {
           Participar da Rifa
         </Button>
 
-        <div className="mt-8 relative w-full h-8 flex overflow-x-hidden">
-          <div className="absolute top-0 left-0 flex items-center whitespace-nowrap animate-marquee">
-            {persuasivePhrases.map((phrase, index) => (
-              <span key={index} className="text-white text-lg font-medium mx-4">
-                {phrase}
-              </span>
-            ))}
-            {persuasivePhrases.map((phrase, index) => (
-              <span
-                key={`duplicate-${index}`}
-                className="text-white text-lg font-medium mx-4"
-              >
-                {phrase}
-              </span>
-            ))}
+        <div className="mt-8 relative w-full overflow-x-hidden rounded-full bg-black/30 border border-white/10 p-2">
+          <div className="relative flex h-8 items-center overflow-x-hidden">
+            <div className="absolute top-0 left-0 flex items-center whitespace-nowrap animate-marquee h-full">
+              {persuasivePhrases.map((phrase, index) => (
+                <span key={index} className="text-white text-lg font-medium mx-4">
+                  {phrase}
+                </span>
+              ))}
+              {persuasivePhrases.map((phrase, index) => (
+                <span
+                  key={`duplicate-${index}`}
+                  className="text-white text-lg font-medium mx-4"
+                >
+                  {phrase}
+                </span>
+              ))}
+            </div>
           </div>
         </div>
       </div>
