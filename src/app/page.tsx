@@ -66,7 +66,7 @@ export default function RafflePage() {
               RIFA RELÂMPAGO ⚡️
             </span>
           </h1>
-          <p className="mt-4 text-lg text-foreground/80">
+          <p className="mt-4 text-lg text-foreground">
             Concorra a R$1.000 no PIX e mude de vida!
           </p>
           <Card className="mt-6 w-full max-w-md bg-card/70 backdrop-blur-sm border-primary/30 shadow-lg shadow-primary/10">
@@ -82,7 +82,7 @@ export default function RafflePage() {
               <h2 className="mt-4 text-2xl font-bold text-accent">
                 R$1.000 no PIX
               </h2>
-              <p className="text-muted-foreground">Sorteio instantâneo, dinheiro na sua conta!</p>
+              <p className="text-foreground/90">Sorteio instantâneo, dinheiro na sua conta!</p>
             </CardContent>
           </Card>
         </div>
