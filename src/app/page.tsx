@@ -67,22 +67,22 @@ export default function RafflePage() {
             </span>
           </h1>
           <p className="mt-4 text-lg text-foreground/80">
-            Concorra a um carro 0km e mude de vida!
+            Concorra a R$1.000 no PIX e mude de vida!
           </p>
           <Card className="mt-6 w-full max-w-md bg-card/70 backdrop-blur-sm border-primary/30 shadow-lg shadow-primary/10">
             <CardContent className="p-4">
               <Image
-                src="https://picsum.photos/seed/car-raffle/600/400"
-                alt="Prêmio da Rifa - Carro 0km"
+                src="https://picsum.photos/seed/pix-money/600/400"
+                alt="Prêmio da Rifa - R$1.000 no PIX"
                 width={600}
                 height={400}
                 className="rounded-lg object-cover w-full h-auto shadow-2xl"
-                data-ai-hint="luxury car"
+                data-ai-hint="money cash"
               />
               <h2 className="mt-4 text-2xl font-bold text-accent">
-                Carro Esportivo X Turbo
+                R$1.000 no PIX
               </h2>
-              <p className="text-muted-foreground">Modelo 2024, 0km, completão!</p>
+              <p className="text-muted-foreground">Sorteio instantâneo, dinheiro na sua conta!</p>
             </CardContent>
           </Card>
         </div>
