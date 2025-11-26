@@ -6,7 +6,7 @@
  * @function generatePersuasiveContent - The function that triggers the flow and returns the generated content.
  */
 
-import {ai} from '@/ai/genkit';
+import { ai } from '@/ai/genkit';
 import {
   GeneratePersuasiveContentInputSchema,
   GeneratePersuasiveContentOutputSchema,
@@ -22,8 +22,8 @@ export async function generatePersuasiveContent(
 
 const generatePersuasiveContentPrompt = ai.definePrompt({
   name: 'generatePersuasiveContentPrompt',
-  input: {schema: GeneratePersuasiveContentInputSchema},
-  output: {schema: GeneratePersuasiveContentOutputSchema},
+  input: { schema: GeneratePersuasiveContentInputSchema },
+  output: { schema: GeneratePersuasiveContentOutputSchema },
   prompt: `You are a marketing expert specializing in creating persuasive content for online raffles.
 
   Generate compelling content for the following raffle, considering the details provided:
@@ -48,8 +48,8 @@ const generatePersuasiveContentFlow = ai.defineFlow(
     inputSchema: GeneratePersuasiveContentInputSchema,
     outputSchema: GeneratePersuasiveContentOutputSchema,
   },
-  async input => {
-    const {output} = await generatePersuasiveContentPrompt(input);
+  async (input) => {
+    const { output } = await generatePersuasiveContentPrompt(input);
     return output!;
   }
 );
