@@ -18,7 +18,7 @@ const Progress = React.forwardRef<
     {...props}
   >
     <ProgressPrimitive.Indicator
-      className="h-full w-full flex-1 bg-primary transition-all"
+      className="h-full w-full flex-1 bg-primary transition-all bg-gradient-to-r from-primary via-accent to-primary bg-[length:200%_200%] animate-[animatedgradient_3s_ease_infinite] relative after:content-[''] after:absolute after:inset-0 after:bg-[linear-gradient(-45deg,rgba(255,255,255,0.2)_25%,transparent_25%,transparent_50%,rgba(255,255,255,0.2)_50%,rgba(255,255,255,0.2)_75%,transparent_75%,transparent)] after:bg-[length:30px_30px] after:animate-[animatedstripes_2s_linear_infinite]"
       style={{ transform: `translateX(-${100 - (value || 0)}%)` }}
     />
   </ProgressPrimitive.Root>
