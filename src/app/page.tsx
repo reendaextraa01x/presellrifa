@@ -14,7 +14,7 @@ export default function RafflePage() {
   const ticketsSoldPercentage = 78;
 
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center p-8 text-center bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-green-900 to-black animated-gradient">
+    <main className="flex min-h-screen flex-col items-center justify-center p-8 text-center bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-green-900 to-black animated-gradient overflow-x-hidden">
       <div className="w-full max-w-2xl relative z-10">
         <h1 className="text-5xl font-extrabold text-white md:text-7xl">
           PARTICIPE DA{' '}
