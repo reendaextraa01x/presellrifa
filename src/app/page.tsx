@@ -1,8 +1,6 @@
 import Image from 'next/image';
-import {
-  generatePersuasiveContent,
-  type GeneratePersuasiveContentInput,
-} from '@/ai/flows/generate-persuasive-content';
+import { generatePersuasiveContent } from '@/ai/flows/generate-persuasive-content';
+import type { GeneratePersuasiveContentInput } from '@/ai/schemas';
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 import { CountdownTimer } from '@/components/countdown-timer';
