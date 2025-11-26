@@ -1,6 +1,12 @@
+'use client';
+
 import Image from 'next/image';
+import { useState, useEffect } from 'react';
 import { generatePersuasiveContent } from '@/ai/flows/generate-persuasive-content';
-import type { GeneratePersuasiveContentInput } from '@/ai/schemas';
+import type {
+  GeneratePersuasiveContentInput,
+  GeneratePersuasiveContentOutput,
+} from '@/ai/schemas';
 import { Header } from '@/components/header';
 import { Footer } from '@/components/footer';
 import { CountdownTimer } from '@/components/countdown-timer';
@@ -9,8 +15,13 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Ticket, ShieldCheck, CheckCircle, Star } from 'lucide-react';
+import { Skeleton } from '@/components/ui/skeleton';
 
-export default async function RafflePage() {
+export default function RafflePage() {
+  const [persuasiveContent, setPersuasiveContent] =
+    useState<GeneratePersuasiveContentOutput | null>(null);
+  const [isLoading, setIsLoading] = useState(true);
+
   const endDate = new Date();
   endDate.setDate(endDate.getDate() + 14);
 
@@ -21,7 +32,27 @@ export default async function RafflePage() {
     channelName: 'Visão de Jogo',
     endDate: endDate.toISOString().split('T')[0],
   };
-  const persuasiveContent = await generatePersuasiveContent(raffleDetails);
+
+  useEffect(() => {
+    async function fetchContent() {
+      try {
+        setIsLoading(true);
+        const content = await generatePersuasiveContent(raffleDetails);
+        setPersuasiveContent(content);
+      } catch (error) {
+        console.error('Failed to generate persuasive content:', error);
+        // Fallback to default content on error
+        setPersuasiveContent({
+          prizeDescription: raffleDetails.prizeDescription,
+          urgencyTrigger: 'Não perca esta chance incrível!',
+          trustSeal: `Sorteio oficial por ${raffleDetails.channelName}`,
+        });
+      } finally {
+        setIsLoading(false);
+      }
+    }
+    fetchContent();
+  }, []);
 
   const prizeImages = PlaceHolderImages.filter(img =>
     img.imageHint.includes('prize')
@@ -42,9 +73,13 @@ export default async function RafflePage() {
             <h1 className="font-headline text-5xl md:text-7xl font-extrabold text-foreground mt-2 mb-4">
               {raffleDetails.raffleName}
             </h1>
-            <p className="max-w-2xl mx-auto text-lg md:text-xl text-muted-foreground mb-8">
-              {persuasiveContent.urgencyTrigger}
-            </p>
+            {isLoading ? (
+              <Skeleton className="h-7 w-1/2 mx-auto" />
+            ) : (
+              <p className="max-w-2xl mx-auto text-lg md:text-xl text-muted-foreground mb-8">
+                {persuasiveContent?.urgencyTrigger}
+              </p>
+            )}
             <CountdownTimer endDate={raffleDetails.endDate} />
             <div className="mt-10">
               <Button
@@ -68,10 +103,18 @@ export default async function RafflePage() {
                 <h3 className="font-headline text-4xl md:text-5xl font-bold mb-4 text-foreground">
                   O Prêmio dos Sonhos
                 </h3>
-                <p className="text-lg text-muted-foreground mb-6">
-                  {persuasiveContent.prizeDescription}
-                </p>
-                <ul className="space-y-4 text-lg text-foreground">
+                {isLoading ? (
+                  <div className="space-y-3">
+                    <Skeleton className="h-5 w-full" />
+                    <Skeleton className="h-5 w-full" />
+                    <Skeleton className="h-5 w-4/5" />
+                  </div>
+                ) : (
+                  <p className="text-lg text-muted-foreground mb-6">
+                    {persuasiveContent?.prizeDescription}
+                  </p>
+                )}
+                <ul className="space-y-4 text-lg text-foreground mt-6">
                   <li className="flex items-center">
                     <CheckCircle className="h-6 w-6 mr-3 text-primary" />
                     Console PlayStation 5 (Edição com Disco)
@@ -142,9 +185,13 @@ export default async function RafflePage() {
             <div className="mt-16 flex justify-center">
               <div className="inline-flex items-center gap-3 rounded-full border-2 border-primary/20 bg-card p-4 shadow-sm">
                 <ShieldCheck className="h-8 w-8 text-primary" />
-                <p className="font-semibold text-foreground">
-                  {persuasiveContent.trustSeal}
-                </p>
+                {isLoading ? (
+                  <Skeleton className="h-5 w-48" />
+                ) : (
+                  <p className="font-semibold text-foreground">
+                    {persuasiveContent?.trustSeal}
+                  </p>
+                )}
               </div>
             </div>
           </div>

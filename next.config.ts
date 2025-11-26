@@ -30,6 +30,11 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  experimental: {
+    allowedDevOrigins: [
+      'https://6000-firebase-studio-1764171203336.cluster-c72u3gwiofapkvxrcwjq5zllcu.cloudworkstations.dev',
+    ],
+  },
 };
 
 export default nextConfig;
