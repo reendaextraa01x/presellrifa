@@ -85,7 +85,7 @@ export default function RafflePage() {
               <h2 className="mt-4 text-2xl font-bold text-accent">
                 R$1.000 no PIX
               </h2>
-              <p className="text-foreground/90">Sorteio instantâneo, dinheiro na sua conta!</p>
+              <p className="text-foreground">Sorteio instantâneo, dinheiro na sua conta!</p>
             </CardContent>
           </Card>
         </div>
@@ -108,7 +108,7 @@ export default function RafflePage() {
                 <span className="text-xs text-muted-foreground block">HORAS</span>
               </div>
               <div className="bg-background/50 p-2 rounded-lg">
-                <span className="text-3xl font-bold text-white">{String(timeLeft.minutes).padStart(2, '0-')}</span>
+                <span className="text-3xl font-bold text-white">{String(timeLeft.minutes).padStart(2, '0')}</span>
                 <span className="text-xs text-muted-foreground block">MIN</span>
               </div>
               <div className="bg-background/50 p-2 rounded-lg">
