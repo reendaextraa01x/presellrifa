@@ -2,7 +2,6 @@
 
 import { Button } from '@/components/ui/button';
 import { Progress } from '@/components/ui/progress';
-import { useState, useEffect } from 'react';
 
 const persuasivePhrases = [
   'ÚLTIMAS UNIDADES DISPONÍVEIS!',
@@ -13,17 +12,6 @@ const persuasivePhrases = [
 
 export default function RafflePage() {
   const ticketsSoldPercentage = 78;
-  const [currentPhraseIndex, setCurrentPhraseIndex] = useState(0);
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrentPhraseIndex(
-        (prevIndex) => (prevIndex + 1) % persuasivePhrases.length
-      );
-    }, 3000); // Change phrase every 3 seconds
-
-    return () => clearInterval(interval);
-  }, []);
 
   return (
     <main className="flex min-h-screen flex-col items-center justify-center p-8 text-center bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-green-900 to-black animated-gradient">
@@ -50,12 +38,21 @@ export default function RafflePage() {
           Participar da Rifa
         </Button>
 
-        <div className="mt-8 h-8 flex items-center justify-center overflow-hidden">
-          <div
-            key={currentPhraseIndex}
-            className="text-white text-lg font-medium animate-fade-in-out"
-          >
-            {persuasivePhrases[currentPhraseIndex]}
+        <div className="mt-8 relative w-full h-8 flex overflow-x-hidden">
+          <div className="absolute top-0 left-0 flex items-center whitespace-nowrap animate-marquee">
+            {persuasivePhrases.map((phrase, index) => (
+              <span key={index} className="text-white text-lg font-medium mx-4">
+                {phrase}
+              </span>
+            ))}
+            {persuasivePhrases.map((phrase, index) => (
+              <span
+                key={`duplicate-${index}`}
+                className="text-white text-lg font-medium mx-4"
+              >
+                {phrase}
+              </span>
+            ))}
           </div>
         </div>
       </div>
