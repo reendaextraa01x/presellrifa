@@ -67,7 +67,7 @@ export default function RafflePage() {
             </span>
           </h1>
           <p
-            className="mt-4 text-xl font-bold text-white/90"
+            className="mt-4 text-xl font-bold text-white"
             style={{ textShadow: '0 2px 4px rgba(0,0,0,0.5)' }}
           >
             Concorra a R$1.000 no PIX e mude de vida!
@@ -119,7 +119,7 @@ export default function RafflePage() {
           </Card>
 
           {/* Progress Bar */}
-          <div className="w-full max-w-sm">
+          <div className="w-full max-w-sm bg-black/50 border border-primary/20 rounded-lg p-4 shadow-lg shadow-primary/10">
             <Progress value={ticketsSoldPercentage} className="h-4 w-full" />
             <p className="mt-3 text-base font-semibold text-accent flex items-center justify-center">
               <Users className="mr-2 h-5 w-5"/>
