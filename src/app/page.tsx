@@ -21,6 +21,7 @@ export default function RafflePage() {
   const [persuasiveContent, setPersuasiveContent] =
     useState<GeneratePersuasiveContentOutput | null>(null);
   const [isLoading, setIsLoading] = useState(true);
+  const [currentMonth, setCurrentMonth] = useState('');
 
   const endDate = new Date();
   endDate.setDate(endDate.getDate() + 14);
@@ -52,6 +53,9 @@ export default function RafflePage() {
       }
     }
     fetchContent();
+
+    // Set month on client to avoid hydration mismatch
+    setCurrentMonth(new Date().toLocaleString('default', { month: 'long' }));
   }, []);
 
   const prizeImages = PlaceHolderImages.filter(img =>
@@ -176,7 +180,7 @@ export default function RafflePage() {
                     </blockquote>
                     <p className="font-bold text-lg mt-4">Vencedor {index + 1}</p>
                     <p className="text-sm text-muted-foreground">
-                      Rifa de {new Date().toLocaleString('default', { month: 'long' })}
+                      Rifa de {currentMonth}
                     </p>
                   </CardContent>
                 </Card>
